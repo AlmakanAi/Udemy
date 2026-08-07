@@ -1,6 +1,6 @@
 // numberが素数か否か判定する
 void main() {
-  int number = 0;
+  final int number = 0;
   if (isPrime(number)) {
     print('${number}は素数です。');
   } else {
@@ -9,12 +9,13 @@ void main() {
 }
 
 // MEMO: 数値が素数であるか否かを判定する関数
-bool isPrime(int arg) {
-  if (arg < 2) {
+bool isPrime(int number) {
+  // １をガードする節
+  if (number < 2) {
     return false;
   }
   for (int divideNumber = 2; divideNumber < arg; divideNumber++) {
-    if (arg % divideNumber == 0) {
+    if (number % divideNumber == 0) {
       return false;
     }
   }
